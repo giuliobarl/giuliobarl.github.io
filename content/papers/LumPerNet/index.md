@@ -7,7 +7,7 @@ author: ["Giulio Barletta", "Simon Ternes", "Saif Ali", "Zohair Abbas", "Chiara 
 description: "This paper presents the novel LumPerNet protocol for perovskite solar cells degradation diagnostics. Preprint published in arXiv, 2025." 
 summary: "This paper presents the novel LumPerNet protocol for perovskite solar cells degradation diagnostics." 
 cover:
-    image: "cover_figure.png"
+    image: "front_cover.png"
     alt: "LumPerNet"
     relative: false
 editPost:
@@ -47,8 +47,6 @@ https://doi.org/10.1002/solr.70433.
 
 ```BibTeX
 @article{barletta2026quantifying,
-METADATA
-@article{https://doi.org/10.1002/solr.70433,
 author = {Barletta, Giulio and Ternes, Simon and Ali, Saif and Abbas, Zohair and Ostendi, Chiara and D’Addio, Marialucia and Magliano, Erica and Asinari, Pietro and Chiavazzo, Eliodoro and Carlo, Aldo Di},
 title = {Quantifying Perovskite Solar Cell Degradation via Machine Learning From Spatially Resolved Multimodal Luminescence Time Series},
 journal = {Solar RRL},
