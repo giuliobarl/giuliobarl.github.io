@@ -42,7 +42,7 @@ The design of practical sorbent materials for thermochemical energy storage rema
 
 Mondello, Alessio, et al.,
 High-throughput Bayesian optimization of cement-salt hydrates composites for seasonal thermochemical energy storage,
-Materials Today sustainability,
+Materials Today Sustainability,
 2026,
 https://doi.org/10.1016/j.mtsust.2026.101501.
 
