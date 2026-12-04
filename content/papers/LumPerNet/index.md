@@ -4,7 +4,7 @@ date: 2026-07-28
 lastmod: 2026-07-28
 tags: ["Artificial Intelligence", "Machine Learning", "Perovskite", "Photovoltaics", "Luminescence Imaging", "Degradation Diagnostics", "Efficiency Retention"]
 author: ["Giulio Barletta", "Simon Ternes", "Saif Ali", "Zohair Abbas", "Chiara Ostendi", "Marialucia D'Addio", "Erica Magliano", "Pietro Asinari", "Eliodoro Chiavazzo", "Aldo Di Carlo"]
-description: "This paper presents the novel LumPerNet protocol for perovskite solar cells degradation diagnostics. Preprint published in arXiv, 2025." 
+description: "This paper presents the novel LumPerNet protocol for perovskite solar cells degradation diagnostics. Published in Solar RRL, 2026." 
 summary: "This paper presents the novel LumPerNet protocol for perovskite solar cells degradation diagnostics." 
 cover:
     image: "front_cover.png"
@@ -47,7 +47,7 @@ https://doi.org/10.1002/solr.70433.
 
 ```BibTeX
 @article{barletta2026quantifying,
-author = {Barletta, Giulio and Ternes, Simon and Ali, Saif and Abbas, Zohair and Ostendi, Chiara and D’Addio, Marialucia and Magliano, Erica and Asinari, Pietro and Chiavazzo, Eliodoro and Carlo, Aldo Di},
+author = {Barletta, Giulio and Ternes, Simon and Ali, Saif and Abbas, Zohair and Ostendi, Chiara and D’Addio, Marialucia and Magliano, Erica and Asinari, Pietro and Chiavazzo, Eliodoro and Di Carlo, Aldo},
 title = {Quantifying Perovskite Solar Cell Degradation via Machine Learning From Spatially Resolved Multimodal Luminescence Time Series},
 journal = {Solar RRL},
 volume = {10},

@@ -5,7 +5,7 @@ lastmod: 2026-06-25
 tags: ["Artificial Intelligence", "Machine Learning", "Perovskite", "Photovoltaics", "Luminescence Imaging", "Degradation Diagnostics", "Efficiency Retention"]
 author: ["Giulio Barletta"]
 description: "This repository contains the code associated with the paper: **Quantifying Perovskite Solar Cell Degradation via Machine Learning from Spatially Resolved Multimodal Luminescence Time Series**." 
-summary: "This repository contains the code associated with the paper: **Quantifying Perovskite Solar Cell Degradation via Machine Learning from Spatially Resolved Multimodal Luminescence Time Series**.." 
+summary: "This repository contains the code associated with the paper: **Quantifying Perovskite Solar Cell Degradation via Machine Learning from Spatially Resolved Multimodal Luminescence Time Series**."
 cover:
     image: "cover_figure.png"
     alt: "LumPerNet"
@@ -31,7 +31,7 @@ This repository contains the code associated with the paper:
 
 [**Quantifying Perovskite Solar Cell Degradation via Machine Learning from Spatially Resolved Multimodal Luminescence Time Series**](https://doi.org/10.1002/solr.70433). Giulio Barletta, Simon Ternes, Saif Ali, Zohair Abbas, Chiara Ostendi, Marialucia D'Addio, Erica Magliano, Pietro Asinari, Eliodoro Chiavazzo, Aldo Di Carlo. Solar RRL 2026.
 
-LumPerNet is a deep-learning pipeline for predicting the degradation state of perovskite solar cells from spatially resolved luminescence imaging and associated JV measurements.
+```LumPerNet``` is a deep-learning pipeline for predicting the degradation state of perovskite solar cells from spatially resolved luminescence imaging and associated JV measurements.
 
 For further details, refer to the associated article.
 
